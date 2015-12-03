@@ -1,6 +1,6 @@
 Draft Agenda for MPI RMA Working Group: December 2015
 
-Copied over from the September meeting.  Needs update.
+Copied over from the September meeting, with notes added during that meeting. Needs update for December.
 
 1.     #396 - RMA needs new assertions for passive-target epochs. Current status (9/15): Proposed text available. Please review. Also needs input from implementations about how they might make use of the assertions. Only assertions that some implementation can exploit will be considered.
 1.     #397 - extend the use of MPI_WIN_SHARED_QUERY to all windows. Text proposed, straw vote 4/2/0. Current status (9/15): Additional rationale added about why Win_create_dynamic is excluded.
