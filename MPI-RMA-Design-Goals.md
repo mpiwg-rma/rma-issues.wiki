@@ -1,4 +1,4 @@
-MPI RMA Design Goals
+# MPI RMA Design Goals
 
 The existing MPI-2 RMA API appears to not meet the needs of application programmers and library writers and hence is not widely used. RMA as a programming paradigm, however, is still valued and needed. The goal of this subgroup is to fix the existing MPI-2 RMA API or develop a new API that library writers (e.g., PGAS and Global Arrays) and application programmers will use.
 
@@ -21,7 +21,7 @@ More details on the goals and constraints for an MPI RMA model
 
 
 
-Background on Design Goals
+## Background on Design Goals
 
 See the presentation. The goals come from feedback from those trying to use MPI RMA (such as the the paper describing problems using MPI RMA to implement PGAS languages) and other users. The goals do not include providing an interface for all possible RMA operations; rather, provide support for a significant number of applications.
 Attachments
