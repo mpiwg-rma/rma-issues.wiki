@@ -1,30 +1,30 @@
-Welcome to the RMA Working group wiki!
+**Welcome to the RMA Working group wiki!**
 
-Draft Agenda for the RMA group for the next MPI Forum Meeting
+[[Draft Agenda for the RMA group for the next MPI Forum Meeting|Draft Agenda for MPI RMA Working Group: December 2015]]
 
 Old information from the old RMA Working group wiki:
 
-Remote Memory Access Working Group Wiki Pages
+## Remote Memory Access Working Group Wiki Pages
 
-    Some answers to the discussion during the RMA session
-    Undefined or Erroneous RMA operations
-    Comments on "Flexible RMA Synchronization for MPI-3"
-    Comments on ordering semantics of one-sided
-    Registration of datatypes and operations for one-sided communication (Ticket #35)
-    One-sided communication improvements by slight extensions to current interface (Ticket #139)
-    Modernize Fortran ALLOC_MEM example (Ticket #184) 
+1. Some answers to the discussion during the RMA session
+1.     Undefined or Erroneous RMA operations
+1.     Comments on "Flexible RMA Synchronization for MPI-3"
+1.     Comments on ordering semantics of one-sided
+1.     Registration of datatypes and operations for one-sided communication (Ticket #35)
+1.     One-sided communication improvements by slight extensions to current interface (Ticket #139)
+1.     Modernize Fortran ALLOC_MEM example (Ticket #184) 
 
-Working Proposals
+### Working Proposals
 
-    RMA Proposal 1
-    RMA Proposal 2 (no longer under discussion but retained for reference) 
+1. RMA Proposal 1
+1.     RMA Proposal 2 (no longer under discussion but retained for reference) 
 
-Presentations
+### Presentations
 
-    Overview Presentation Download
-    RMA operations compatibility table (PDF) Download (PPTX) Download 
+1. Overview Presentation Download
+1.     RMA operations compatibility table (PDF) Download (PPTX) Download 
 
-Telecon Information (No longer valid)
+### Telecon Information (No longer valid)
 
     Time: When scheduled
     Domestic dial number: 866-654-6744
