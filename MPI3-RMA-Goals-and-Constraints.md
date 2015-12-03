@@ -1,4 +1,4 @@
-MPI3 RMA Goals and Constraints
+## MPI3 RMA Goals and Constraints
 
 There are many competing goals and constraints for an MPI RMA model. This page is intended to capture, in a concise fashion, those issues, including references where appropriate. One problem in discussions to date is that different uses may have different, incompatible requirements. Note that MPI may provide ways to optimize for certain choices, or may decide not to support certain programming models.
 
