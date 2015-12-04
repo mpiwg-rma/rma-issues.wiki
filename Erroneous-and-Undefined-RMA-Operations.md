@@ -1,0 +1,1 @@
+The MPI 2.0 specification defines some RMA operations, such as overlapping MPI_PUTs, as erroneous. Some applications have more tolerant semantics and instead simply make such operations undefined but not erroneous. Is there any reason not to relax this statement and make such operations undefined?
