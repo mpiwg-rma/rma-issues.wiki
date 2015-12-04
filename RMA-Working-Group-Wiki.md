@@ -9,10 +9,10 @@ Old information from the old RMA Working group wiki:
 1. [[Some answers to the discussion during the RMA session]]
 1. [[Erroneous and Undefined RMA operations]]
 1. [[Comments on Flexible RMA Synchronization for MPI-3]]
-1.     Comments on ordering semantics of one-sided
-1.     Registration of datatypes and operations for one-sided communication (Ticket #35)
-1.     One-sided communication improvements by slight extensions to current interface (Ticket #139)
-1.     Modernize Fortran ALLOC_MEM example (Ticket #184) 
+1. [[Comments on ordering semantics of one-sided|MPI RMA Ordering Semantics]]
+1. Registration of datatypes and operations for one-sided communication (Ticket #35)
+1. One-sided communication improvements by slight extensions to current interface (Ticket #139)
+1. Modernize Fortran ALLOC_MEM example (Ticket #184) 
 
 ### Working Proposals
 
