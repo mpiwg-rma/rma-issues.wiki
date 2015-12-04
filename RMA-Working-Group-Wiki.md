@@ -6,7 +6,7 @@ Old information from the old RMA Working group wiki:
 
 ## Remote Memory Access Working Group Wiki Pages
 
-1. Some answers to the discussion during the RMA session
+1. [[Some answers to the discussion during the RMA session]]
 1.     Undefined or Erroneous RMA operations
 1.     Comments on "Flexible RMA Synchronization for MPI-3"
 1.     Comments on ordering semantics of one-sided
