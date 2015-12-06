@@ -22,11 +22,15 @@ Old information from the old RMA Working group wiki:
 ### Presentations
 
 1. Overview Presentation Download
-1.     RMA operations compatibility table (PDF) Download (PPTX) Download 
+1. RMA operations compatibility table (PDF) Download (PPTX) Download 
 
 ### Telecon Information (No longer valid)
 
-    Time: When scheduled
-    Domestic dial number: 866-654-6744
-    International dial number: 517-308-8226
-    Passcode: 6086006 
+* Time: When scheduled
+*     Domestic dial number: 866-654-6744
+*     International dial number: 517-308-8226
+*     Passcode: 6086006 
+
+### Background on Design Goals
+
+See the presentation. The goals come from feedback from those trying to use MPI RMA (such as the the paper describing problems using MPI RMA to implement PGAS languages) and other users. The goals do not include providing an interface for all possible RMA operations; rather, provide support for a significant number of applications. 
