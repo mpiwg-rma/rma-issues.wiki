@@ -22,7 +22,7 @@ Old information from the old RMA Working group wiki:
 ### Presentations
 
 1. Overview Presentation Download
-1. RMA operations compatibility table (PDF) Download (PPTX) Download 
+1. RMA operations compatibility table ([[PDF|attachments/rma_op_matrix.pdf]]) Download (PPTX) Download 
 
 ### Telecon Information (No longer valid)
 
