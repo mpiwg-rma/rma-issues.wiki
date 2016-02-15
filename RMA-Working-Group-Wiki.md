@@ -24,12 +24,12 @@ Old information from the old RMA Working group wiki:
 1. [[Overview Presentation Download|attachments/rma-overview-2-11a.pptx]]
 1. RMA operations compatibility table ([[PDF|attachments/rma_op_matrix.pdf]]) Download ([[PPTX|attachments/rma_op_matrix.pptx]]) Download 
 
-### Telecon Information (No longer valid)
+### Telecon Information 
 
 * Time: When scheduled
-*     Domestic dial number: 866-654-6744
-*     International dial number: 517-308-8226
-*     Passcode: 6086006 
+*     Domestic dial number: 
+*     International dial number: 
+*     Passcode:  
 
 ### Background on Design Goals
 
