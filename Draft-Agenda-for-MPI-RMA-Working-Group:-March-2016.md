@@ -4,7 +4,7 @@ Copied over from the December, 2015 meeting, with notes added during that meetin
 
 The goal for the March meeting is to clean up all of the leftovers from the previous meetings, and move the active items to the new wiki for continued discussion.
 
-Issues that have been migrated to the new wiki.
+Issues that have been migrated to the new wiki.  Unfortunately, the command that worked for links in the old wiki does not work here.  Does anyone know how to make "#24" link to issue #24 in the MPI standard?  Will "#1" work for the first issue added to the mpiwg-rma?
 
 1.     #24 - RMA needs new assertions for passive-target epochs. Current status (9/15): Proposed text available. Please review. Also needs input from implementations about how they might make use of the assertions. Only assertions that some implementation can exploit will be considered.
 1.     #23 - extend the use of MPI_WIN_SHARED_QUERY to all windows. Text proposed, straw vote 4/2/0. Current status (9/15): Additional rationale added about why Win_create_dynamic is excluded.
