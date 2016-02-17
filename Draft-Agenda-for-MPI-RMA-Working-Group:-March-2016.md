@@ -4,10 +4,10 @@ Copied over from the December, 2015 meeting, with notes added during that meetin
 
 The goal for the March meeting is to clean up all of the leftovers from the previous meetings, and move the active items to the new wiki for continued discussion.
 
-**Issues that have been migrated to the new wiki.**  Unfortunately, the command that worked for links in the old wiki does not work here, and there is no convenient way to link to issues from the wiki (you have to provide the link yourself).  You'll need to look in the [list of issues](https://github.com/mpi-forum/mpi-issues/issues) area to find the content of the enumerated issue. 
+**Issues that have been migrated to the new wiki.**  
 
-1.     #24 - RMA needs new assertions for passive-target epochs. Current status (9/15): Proposed text available. Please review. Also needs input from implementations about how they might make use of the assertions. Only assertions that some implementation can exploit will be considered.
-1.     #23 - extend the use of MPI_WIN_SHARED_QUERY to all windows. Text proposed, straw vote 4/2/0. Current status (9/15): Additional rationale added about why Win_create_dynamic is excluded.
+1.     [#24](https://github.com/mpi-forum/mpi-issues/issues/24) - RMA needs new assertions for passive-target epochs. Current status (9/15): Proposed text available. Please review. Also needs input from implementations about how they might make use of the assertions. Only assertions that some implementation can exploit will be considered.
+1.     [#23](https://github.com/mpi-forum/mpi-issues/issues/23) - extend the use of MPI_WIN_SHARED_QUERY to all windows. Text proposed, straw vote 4/2/0. Current status (9/15): Additional rationale added about why Win_create_dynamic is excluded.
 
 **Issues that refer to tickets in the old wiki.**  These will be considered dead at the end of the March 2016 meeting unless explicitly moved to the new wiki as an rma issue (either in the wg-rma issues on in the MPI standard issues).
 
