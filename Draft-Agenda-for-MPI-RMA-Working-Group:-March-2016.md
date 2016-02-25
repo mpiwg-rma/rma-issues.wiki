@@ -1,6 +1,6 @@
 Draft Agenda for MPI RMA Working Group: March 2016
 
-Copied over from the December, 2015 meeting, with notes added during that meeting. Needs update for December.
+Copied over from the December 2015 meeting, with notes added during that meeting. Needs update for December.
 
 The goal for the March meeting is to clean up all of the leftovers from the previous meetings, and move the active items to the new wiki for continued discussion.
 
