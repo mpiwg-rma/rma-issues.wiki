@@ -1,5 +1,7 @@
 Draft Agenda for MPI RMA Working Group: March 2016
 
+**_(Notes from the meeting are at the bottom of this page.)_**
+
 Copied over from the December 2015 meeting, with notes added during that meeting. Needs update for December.
 
 The goal for the March meeting is to clean up all of the leftovers from the previous meetings, and move the active items to the new wiki for continued discussion.
@@ -22,3 +24,26 @@ The goal for the March meeting is to clean up all of the leftovers from the prev
 1.     We still need the handle the issue raised by #456.
 1.     There are also remaining items from the 3.1 discussion; see https://docs.google.com/document/d/1MX6NRDaq6GxslM06q_COu5uFtJjPyCqtlh09g1pc-L8/edit
 1.     Require only one synchronization mode for a window (e.g., only passive, or only active). This would not be a backward compatible change, but it is not clear that any users need it, and it is difficult to implement correctly and efficiently.
+
+
+### Notes from the Working Group Meeting, March 2016
+
+Issues moved to new wiki
+
+1. [#24](https://github.com/mpi-forum/mpi-issues/issues/24): Jeff and Pavan will fix the ticket
+1. [#23](https://github.com/mpi-forum/mpi-issues/issues/23): Jeff will fix the ticket
+
+Tickets in the [old wiki](https://svn.mpi-forum.org/trac/mpi-forum-web/report/1?sort=ticket&asc=1&page=1)
+
+1. #416: Jeff will move to new wiki
+1. #434: Jeff will move to new wiki
+1. #436: Jeff will move to new wiki
+1. #438: Jeff will move to new wiki
+1. #439: Needs discussion. Jim will move to new wiki.
+1. #459: Jeff will either close or move to new wiki
+1. #475: Needs discussion and possible migration to new wiki
+1. Nonblocking RMA epochs paper: Pavan or Bill should create a ticket.
+1. Shared memory (#456): No resolution
+1. Old Google docs spreadsheet is done.
+1. Nathan will create a ticket.
+1. MPI_Win_sync: Lot of discussion. Jeff will create one or more tickets on Win_sync.
