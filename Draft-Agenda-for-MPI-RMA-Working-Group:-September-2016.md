@@ -1,5 +1,5 @@
 ## RMA Working Group
 
 ### Open Issues
-* #16
-* #23
+* [[#1|https://github.com/mpiwg-rma/rma-issues/issues/1]
+* [[#2|https://github.com/mpiwg-rma/rma-issues/issues/2]
