@@ -1,5 +1,7 @@
 **Welcome to the RMA Working group wiki!**
 
+[[Agenda for the RMA group for the September 2016 MPI Forum Meeting|Draft Agenda for MPI RMA Working Group: September 2016]]
+
 [[Agenda for the RMA group for the June 2016 MPI Forum Meeting|Draft Agenda for MPI RMA Working Group: June 2016]]
 
 [[Agenda for the RMA group for the March 2016 MPI Forum Meeting|Draft Agenda for MPI RMA Working Group: March 2016]]
