@@ -2,4 +2,4 @@
 
 ### Open Issues
 * [[Attributes on MPI windows|https://github.com/mpiwg-rma/rma-issues/issues/1]]
-* [[#2|https://github.com/mpiwg-rma/rma-issues/issues/2]]
+* [[Deprecate usage of MPI_MINLOC and MPI_MAXLOC with accumulate|https://github.com/mpiwg-rma/rma-issues/issues/2]]
