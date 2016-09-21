@@ -2,8 +2,8 @@
 
 ### Open Issues
 Working group issues
-* [[Attributes on MPI windows|https://github.com/mpiwg-rma/rma-issues/issues/1]]
-* [[Deprecate usage of MPI_MINLOC and MPI_MAXLOC with accumulate|https://github.com/mpiwg-rma/rma-issues/issues/2]]
+* [[Attributes on MPI windows|https://github.com/mpiwg-rma/rma-issues/issues/1]]<br>Type of the attributes (integer, but what kind of integer)
+* [[Deprecate usage of MPI_MINLOC and MPI_MAXLOC with accumulate|https://github.com/mpiwg-rma/rma-issues/issues/2]]<br>Long discussion that veered into the rationale behind the restrictions on MPI_Accumulate an friends to only allow predefined operators (including these two).
 
 MPI Forum issues
 * [[relax constraints on MPI_WIN_SHARED_QUERY|https://github.com/mpi-forum/mpi-issues/issues/23]]
