@@ -2,23 +2,23 @@
 
 ### Open Issues
 Working group issues
-* #1 [[Attributes on MPI windows|https://github.com/mpiwg-rma/rma-issues/issues/1]]<br>Type of the attributes (integer, but what kind of integer)
-* #2 [[Deprecate usage of MPI_MINLOC and MPI_MAXLOC with accumulate|https://github.com/mpiwg-rma/rma-issues/issues/2]]<br>Long discussion that veered into the rationale behind the restrictions on MPI_Accumulate an friends to only allow predefined operators (including these two).
+* #1 [[Attributes on MPI windows|https://github.com/mpiwg-rma/rma-issues/issues/1]]<br>Type of the attributes (integer, but what kind of integer)<br> Next steps: Bill to propose text
+* #2 [[Deprecate usage of MPI_MINLOC and MPI_MAXLOC with accumulate|https://github.com/mpiwg-rma/rma-issues/issues/2]]<br>Long discussion that veered into the rationale behind the restrictions on MPI_Accumulate an friends to only allow predefined operators (including these two).<br> Next steps: Still pending.  Could benefit with a summary of the discussion, separating out the different issues.
 
 MPI Forum issues
-* #23 [[relax constraints on MPI_WIN_SHARED_QUERY|https://github.com/mpi-forum/mpi-issues/issues/23]]<br>Allow this routine to be called for any (non-Dynamic) Window in case the implementation has used shared memory.
-* #24 [[new assertions for passive-target epochs|https://github.com/mpi-forum/mpi-issues/issues/24]]<br>A collection of additional assertions to be used in the passive target case.  Consider each independently.
-* #31 [[MPI_COMM_TYPE_ADDRESS_SPACE|https://github.com/mpi-forum/mpi-issues/issues/31]]<br>New comm_split_type type for MPI processes that share an address space (not strictly RMA, but impacts RMA chapter)
-* #36 [[MPI Accumulate operation restrictions|https://github.com/mpi-forum/mpi-issues/issues/36]]<br>Provide a way to allow any combination of operations to the same location in RMA accumulate operations (possibly as the default)
-* #37 [[Errata: MPI Active Target synchronization requirements|https://github.com/mpi-forum/mpi-issues/issues/37]]<br>The infamous 434; the todo is to draft some clarifying text.  Need to assign this task.
-* #38 [[Errata: MPI Unified window clarification|https://github.com/mpi-forum/mpi-issues/issues/38]]<br>Clarify synchronization text.
-* #39 [[Interpretation of MPI_WIN_BASE for shared memory windows|https://github.com/mpi-forum/mpi-issues/issues/39]]<br> What does MPI_WIN_BASE mean for MPI_Win_allocate_shared?  A preference was selected at a previous meeting, but next steps are needed.
-* #40 [[deprecate MPI_WIN_SYNC|https://github.com/mpi-forum/mpi-issues/issues/40]]<br>Rely on the language rather than Win_sync
-* #41 [[extend MPI_WIN_SYNC for Fortran|https://github.com/mpi-forum/mpi-issues/issues/41]]<br>An alternative to the above, intended for Fortran.
-* #42 [[advice to users about MPI shared memory and C(++)11|https://github.com/mpi-forum/mpi-issues/issues/42]]<br>As above, but targeted at C/C++ 11 users
-* #46 [[fine-grain specification of RMA op+type in window info(x|https://github.com/mpi-forum/mpi-issues/issues/46]]<br>Place holder for a proposals from the old wiki, but not yet in a form to discuss
-* #47 [[RMA sync ops with vector of windows|https://github.com/mpi-forum/mpi-issues/issues/47]]<br>Provide a way to use a single call to synchronize a vector of MPI_Win objects
-* #48 [[RMA Notification|https://github.com/mpi-forum/mpi-issues/issues/48]]<br>Add notification to passive-target
-* #49 [[Allow MPI_Win_sync outside of RMA epoch|https://github.com/mpi-forum/mpi-issues/issues/49]]<br>As it says, though the proposed text is broader and probably needs to be tightened.
-* #59 [[RMA Notification|https://github.com/mpi-forum/mpi-issues/issues/59]]<br>Mostly a duplicate to the [[RMA Notification|https://github.com/mpi-forum/mpi-issues/issues/48]] above, but with more comments
-* #61 [[Errata for Passive Target RMA on shared memory|https://github.com/mpi-forum/mpi-issues/issues/61]]<br>Clear errata on text with simple fix
+* #23 [[relax constraints on MPI_WIN_SHARED_QUERY|https://github.com/mpi-forum/mpi-issues/issues/23]]<br>Allow this routine to be called for any (non-Dynamic) Window in case the implementation has used shared memory.<br>Next steps: make reading for a reading; need precise text and all issues addressed.
+* #24 [[new assertions for passive-target epochs|https://github.com/mpi-forum/mpi-issues/issues/24]]<br>A collection of additional assertions to be used in the passive target case.  Consider each independently.<br>Next steps: Take first 4 asserts and make them into a proposal with complete text.  Remaining two need more discussion.
+* #31 [[MPI_COMM_TYPE_ADDRESS_SPACE|https://github.com/mpi-forum/mpi-issues/issues/31]]<br>New comm_split_type type for MPI processes that share an address space (not strictly RMA, but impacts RMA chapter)<br>Next steps: Ignore while the hybrid group considers.
+* #36 [[MPI Accumulate operation restrictions|https://github.com/mpi-forum/mpi-issues/issues/36]]<br>Provide a way to allow any combination of operations to the same location in RMA accumulate operations (possibly as the default)<br>Next steps: Pavan to provide text.
+* #37 [[Errata: MPI Active Target synchronization requirements|https://github.com/mpi-forum/mpi-issues/issues/37]]<br>The infamous 434; the todo is to draft some clarifying text.  Need to assign this task.<br> Next steps: Bill to draft text.
+* #38 [[Errata: MPI Unified window clarification|https://github.com/mpi-forum/mpi-issues/issues/38]]<br>Clarify synchronization text.<br>Next steps: Text shold describe the problem in more detail (the specific shared memory issues).  Pavan to lead text change with help from Bill and Rajeev and rest of RMA WG.
+* #39 [[Interpretation of MPI_WIN_BASE for shared memory windows|https://github.com/mpi-forum/mpi-issues/issues/39]]<br> What does MPI_WIN_BASE mean for MPI_Win_allocate_shared?  A preference was selected at a previous meeting, but next steps are needed.<br>Need complete and specific text for option 1.  Ask Jeff to create.
+* #40 [[deprecate MPI_WIN_SYNC|https://github.com/mpi-forum/mpi-issues/issues/40]]<br>Rely on the language rather than Win_sync<br>Next step: Close as will-not-do.
+* #41 [[extend MPI_WIN_SYNC for Fortran|https://github.com/mpi-forum/mpi-issues/issues/41]]<br>An alternative to the above, intended for Fortran.<br>Next step: Close as will-not-do
+* #42 [[advice to users about MPI shared memory and C(++)11|https://github.com/mpi-forum/mpi-issues/issues/42]]<br>As above, but targeted at C/C++ 11 users<br>Next step: Need specific text for the advice to users.  Bill to do?
+* #46 [[fine-grain specification of RMA op+type in window info(x|https://github.com/mpi-forum/mpi-issues/issues/46]]<br>Place holder for a proposals from the old wiki, but not yet in a form to discuss<br>Pavan and Jeff to handle; disposition is to close this one or greatly restrict it.
+* #47 [[RMA sync ops with vector of windows|https://github.com/mpi-forum/mpi-issues/issues/47]]<br>Provide a way to use a single call to synchronize a vector of MPI_Win objects<br>Next steps: Link with discussion of non-blocking epochs and decide in that context.
+* #48 [[RMA Notification|https://github.com/mpi-forum/mpi-issues/issues/48]]<br>Add notification to passive-target<br>Next steps: Add note that closed because (a) can use send/receive and (b) too tightly connected to specific hardware capabilities.
+* #49 [[Allow MPI_Win_sync outside of RMA epoch|https://github.com/mpi-forum/mpi-issues/issues/49]]<br>As it says, though the proposed text is broader and probably needs to be tightened.<br>Next steps: Ask for use case; note that one approach is to call lockall immediately after creating the window and never unlocking until right before the win_free.
+* #59 [[RMA Notification|https://github.com/mpi-forum/mpi-issues/issues/59]]<br>Mostly a duplicate to the [[RMA Notification|https://github.com/mpi-forum/mpi-issues/issues/48]] above, but with more comments<br>Next steps: as #48 above.
+* #61 [[Errata for Passive Target RMA on shared memory|https://github.com/mpi-forum/mpi-issues/issues/61]]<br>Clear errata on text with simple fix<br>Next steps: straw vote to consider as level 0 errata, though still needs to be added to errata page.
