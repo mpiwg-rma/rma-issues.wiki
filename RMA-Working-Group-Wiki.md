@@ -1,5 +1,9 @@
 **Welcome to the RMA Working group wiki!**
 
+Recent pages:
+[[What Pages Can Be Used for RMA Targets|https://github.com/mpiwg-rma/rma-issues/wiki/What-memory-can-be-used-for-RMA-targets%3F]]
+
+
 [[Agenda for the RMA group for the September 2016 MPI Forum Meeting|Draft Agenda for MPI RMA Working Group: September 2016]]
 
 [[Agenda for the RMA group for the June 2016 MPI Forum Meeting|Draft Agenda for MPI RMA Working Group: June 2016]]
