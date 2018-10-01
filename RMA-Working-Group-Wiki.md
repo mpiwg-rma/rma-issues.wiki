@@ -2,7 +2,7 @@
 
 Recent pages:
 * [[What Pages Can Be Used for RMA Targets|https://github.com/mpiwg-rma/rma-issues/wiki/What-memory-can-be-used-for-RMA-targets%3F]]
-* [[Large Count MPI|https://github.com/mpiwg-rma/rma-issues/wiki/Large-Count-MPI]]
+* [[Large Count RMA|https://github.com/mpiwg-rma/rma-issues/wiki/Large-Count-RMA]]
 
 
 [[Agenda for the RMA group for the September 2016 MPI Forum Meeting|Draft Agenda for MPI RMA Working Group: September 2016]]
