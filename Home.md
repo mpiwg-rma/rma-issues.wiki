@@ -6,4 +6,4 @@ The meeting information is available at https://github.com/mpiwg-rma/rma-issues/
 
 Further meetings will be announced here and on the [RMA-WG mailing list](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-rma).
 
-[[RMA Working Group Wiki]]
+Meeting notes can be found at https://github.com/mpiwg-rma/rma-issues/wiki/Meeting-Notes
