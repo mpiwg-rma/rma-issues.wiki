@@ -1,5 +1,14 @@
 # Meeting Notes
 
+## March 10, 2022
+Main topic was the organization of a small workshop/symposium meant to gather input from users, implementors, and vendors on the future of MPI RMA. A proposal to hold such a workshop at ISC'22 was rejected so we will do it on our own, likely virtual due to persisting travel restrictions.
+
+Further notes:
+- 2 contiguous days preferable over 2 days in separate weeks
+- Maybe co-located with the MPI Forum in March?
+- Otherwise, week after ISC (week before ISC collides with IPDPS)
+- Joseph will create a doodle poll and set up a dedicated wiki page (link to come)
+
 ## February 10, 2022
 
 We discussed some of the changes proposed after Dan's Semantic Terms review.
