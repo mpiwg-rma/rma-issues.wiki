@@ -1,5 +1,11 @@
 # Meeting Notes
 
+## April 7, 2022
+We discussed the organization of the upcoming workshop in June. Tentative dates set are the week of June 13-16. We also discussed [proposed changes to the RMA progress section](https://github.com/mpiwg-rma/mpi-standard/pull/4).
+
+## March 31, 2022
+We discussed (and finalized) a [proposal](https://github.com/mpiwg-rma/mpi-standard/pull/1) to state that `MPI_Win_free` is generally synchronizing in normative text, not in an AtoI.
+
 ## March 10, 2022
 Main topic was the organization of a small workshop/symposium meant to gather input from users, implementors, and vendors on the future of MPI RMA. A proposal to hold such a workshop at ISC'22 was rejected so we will do it on our own, likely virtual due to persisting travel restrictions.
 
