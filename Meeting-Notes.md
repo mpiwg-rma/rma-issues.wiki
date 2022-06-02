@@ -1,5 +1,8 @@
 # Meeting Notes
 
+## June 2, 2022
+We discussed the upcoming [FoRMA workshop](https://mpiwg-rma.github.io/forma22/) and a possible solution for the discrepancy between communication operations being nonblocking and being allowed to block waiting for deferred synchronization: we will explicitly mention that these calls are *generally nonblocking* and mention the exception of deferred synchronization (e.g., waiting for the post to occur), which may make one call blocking and incomplete.
+
 ## April 7, 2022
 We discussed the organization of the upcoming workshop in June. Tentative dates set are the week of June 13-16. We also discussed [proposed changes to the RMA progress section](https://github.com/mpiwg-rma/mpi-standard/pull/4).
 
