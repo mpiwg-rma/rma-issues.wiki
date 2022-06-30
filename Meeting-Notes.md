@@ -1,5 +1,8 @@
 # Meeting Notes
 
+## June 30, 2022
+We discussed the question of whether communication calls may block waiting for preceding synchronization to complete if the synchronization return before the synchronization is complete. This is currently allowed for PSCW. We will try to disallow this in the PSCW section through a separate ticket in order to make sure that all calls to communication operations never block.
+
 ## June 2, 2022
 We discussed the upcoming [FoRMA workshop](https://mpiwg-rma.github.io/forma22/) and a possible solution for the discrepancy between communication operations being nonblocking and being allowed to block waiting for deferred synchronization: we will explicitly mention that these calls are *generally nonblocking* and mention the exception of deferred synchronization (e.g., waiting for the post to occur), which may make one call blocking and incomplete.
 
