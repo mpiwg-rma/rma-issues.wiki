@@ -1,5 +1,8 @@
 # Meeting Notes
 
+## July 14, 2022
+We discussed some of the open tickets for MPI 4.1. It is unclear whether we have sufficient time to find consensus on some of the issues (atomic operations, progress semantics) and who would drive them. It seems that there is a general lack of bandwidth for the (rather short) 4.1 cycles. A few points on the semantic terms ticket were also discussed.
+
 ## June 30, 2022
 We discussed the question of whether communication calls may block waiting for preceding synchronization to complete if the synchronization return before the synchronization is complete. This is currently allowed for PSCW. We will try to disallow this in the PSCW section through a separate ticket in order to make sure that all calls to communication operations never block.
 
