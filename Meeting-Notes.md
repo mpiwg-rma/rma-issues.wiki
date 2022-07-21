@@ -1,5 +1,10 @@
 # Meeting Notes
 
+## July 21, 2022
+We discussed the changes to allow calling `MPI_WIN_SHARED_QUERY` on windows other than those created through `MPI_WIN_ALLOCATE_SHARED`. Joseph will move the PR to the Forum for 4.1. We also discussed deprecating `MPI_PROD` and `MPI_M**LOC` in RMA. It appears that there is no good use case for `MPI_PROD` so it may be sensible to deprecate it in 4.1 (and potentially undeprecate it if users complain). There appear to be users for `MPI_M**LOC` in RMA. However, it is unlikely that this feature will ever be available in network hardware. It could be maintained for usability reasons.
+
+Note: we moved from a biweekly to a weekly schedule.
+
 ## July 14, 2022
 We discussed some of the open tickets for MPI 4.1. It is unclear whether we have sufficient time to find consensus on some of the issues (atomic operations, progress semantics) and who would drive them. It seems that there is a general lack of bandwidth for the (rather short) 4.1 cycles. A few points on the semantic terms ticket were also discussed.
 
