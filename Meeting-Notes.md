@@ -1,5 +1,8 @@
 # Meeting Notes
 
+## October 27, 2022
+In a joint meeting with the Semantic Terms WG we discussed the question of whether and which RMA functions should progress non-RMA communication. We agreed that all synchronization except for `MPI_WIN_SYNC` should progress any outstanding communication operations. We will add language to that effect to 4.1 together with an example for how not to rely on `MPI_WIN_SYNC` to progress communication.
+
 ## July 21, 2022
 We discussed the changes to allow calling `MPI_WIN_SHARED_QUERY` on windows other than those created through `MPI_WIN_ALLOCATE_SHARED`. Joseph will move the PR to the Forum for 4.1. We also discussed deprecating `MPI_PROD` and `MPI_M**LOC` in RMA. It appears that there is no good use case for `MPI_PROD` so it may be sensible to deprecate it in 4.1 (and potentially undeprecate it if users complain). There appear to be users for `MPI_M**LOC` in RMA. However, it is unlikely that this feature will ever be available in network hardware. It could be maintained for usability reasons.
 
