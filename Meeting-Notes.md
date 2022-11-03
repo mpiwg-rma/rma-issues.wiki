@@ -1,7 +1,7 @@
 # Meeting Notes
 
-## October 27, 2022
-In a joint meeting with the Semantic Terms WG we discussed the question of whether and which RMA functions should progress non-RMA communication. We agreed that all synchronization except for `MPI_WIN_SYNC` should progress any outstanding communication operations. We will add language to that effect to 4.1 together with an example for how not to rely on `MPI_WIN_SYNC` to progress communication.
+## November 3, 2022
+We discussed the possibility of adding a new function `MPI_WIN_SHARED_QUERY_AT` used to query shared memory from dynamic windows. However, we decided that we should not add new features for dynamic windows in MPI 4.1. We also quickly reviewed action items from the progress discussion last week. Querying progress guarantees from MPI is tricky because some operations may progress (put/get) while others may not (floating point accumulates) without a software agent. Also, future extensions of MPI may provide dynamic progress APIs, for which an attribute would be too static. We need to clarify progress in `MPI_WIN_SYNC` though (https://github.com/mpi-forum/mpi-issues/issues/634).
 
 ## July 21, 2022
 We discussed the changes to allow calling `MPI_WIN_SHARED_QUERY` on windows other than those created through `MPI_WIN_ALLOCATE_SHARED`. Joseph will move the PR to the Forum for 4.1. We also discussed deprecating `MPI_PROD` and `MPI_M**LOC` in RMA. It appears that there is no good use case for `MPI_PROD` so it may be sensible to deprecate it in 4.1 (and potentially undeprecate it if users complain). There appear to be users for `MPI_M**LOC` in RMA. However, it is unlikely that this feature will ever be available in network hardware. It could be maintained for usability reasons.
