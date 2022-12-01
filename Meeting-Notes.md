@@ -1,5 +1,8 @@
 # Meeting Notes
 
+## December 1, 2022
+We discussed the question of using attributes to query support for strong progress (https://github.com/mpi-forum/mpi-issues/issues/635) and found that there are too many dimensions to map to a single attribute. This may be a good use case for the MPI tools interface to provide a playground for exposing such information to the application. We also talked about the collecting applications using MPI RMA in the wiki (https://github.com/mpiwg-rma/mpi-standard/wiki/Application-Overview, restricted access) to build a base of feature used and challenges encountered for future directions. Everyone with access is encouraged to add applications worth further investigating.
+
 ## November 3, 2022
 We discussed the possibility of adding a new function `MPI_WIN_SHARED_QUERY_AT` used to query shared memory from dynamic windows. However, we decided that we should not add new features for dynamic windows in MPI 4.1. We also quickly reviewed action items from the progress discussion last week. Querying progress guarantees from MPI is tricky because some operations may progress (put/get) while others may not (floating point accumulates) without a software agent. Also, future extensions of MPI may provide dynamic progress APIs, for which an attribute would be too static. We need to clarify progress in `MPI_WIN_SYNC` though (https://github.com/mpi-forum/mpi-issues/issues/634).
 
