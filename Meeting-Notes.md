@@ -1,5 +1,8 @@
 # Meeting Notes
 
+## January 19, 2023
+We talked about a way forward for changes in RMA beyond 4.1. We will use a shared document to structure the document text and continue collecting change ideas on Github. The process likely will be virtual, given the ongoing travel restrictions. A discussion ensued about the value PSCW. Eventually, it became clear that we need efficient P2P signalling, which PSCW was meant for but did not fulfill. Send/recv suffers from a disconnect from RMA communication. An RMA-based signalling mechanism should be included in the future. 
+
 ## January 12, 2023
 We quickly reviewed the readings at the MPI Forum (mostly uneventful, smaller changes to https://github.com/mpi-forum/mpi-standard/pull/708) and discussed how to fix `MPI_MODE_NOSTORE` in the face of shared memory and the extension of shared memory to regular windows. No decision has been made yet.
 
