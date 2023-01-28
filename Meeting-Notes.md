@@ -1,5 +1,8 @@
 # Meeting Notes
 
+## January 26, 2023
+We went over the proposal document and started discussions on topics like window allocation and thread-support. Particularly, we discussed whether we should include an explicit handle for network resources (like OSHMEM contexts) or allow for window duplication, with multiple duplicated windows pointing to the same memory region. No decision has been made yet. The discussion also centered around the question of dynamic windows. One solution to the current problem would be an explicit network handle that allows direct access to the remote memory.
+
 ## January 19, 2023
 We talked about a way forward for changes in RMA beyond 4.1. We will use a shared document to structure the document text and continue collecting change ideas on Github. The process likely will be virtual, given the ongoing travel restrictions. A discussion ensued about the value PSCW. Eventually, it became clear that we need efficient P2P signalling, which PSCW was meant for but did not fulfill. Send/recv suffers from a disconnect from RMA communication. An RMA-based signalling mechanism should be included in the future. 
 
