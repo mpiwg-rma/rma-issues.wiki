@@ -1,10 +1,14 @@
 Welcome to the rma-issues wiki!
 
 ## Meeting information
+The RMA WG is currently meeting weekly at on
 
+**Thursday, 10:00 AM - 11:00 AM US Central Time**
+
+The coordinates can be found here:
 [Meeting Information](https://github.com/mpiwg-rma/mpi-standard/wiki)
 
-If you cannot access the above link, please contact Joseph to be added to the RMA WG members group on Github.
+If you cannot access the above link, please contact Joseph or the WG mailing list to be added to the RMA WG members group on Github.
 
 Meetings will be announced on the [RMA-WG mailing list](https://lists.mpi-forum.org/mailman/listinfo/mpiwg-rma).
 
